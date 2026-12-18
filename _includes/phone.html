@@ -1,0 +1,23 @@
+{%- comment -%}
+  A phone running the Knalpunt app. Example data only.
+  Params: screen (HTML for the app body), label (accessible description),
+  tab (home | add | profile), class (extra classes).
+{%- endcomment -%}
+<div class="phone {{ include.class }}" role="img" aria-label="{{ include.label }}">
+  <div class="phone-screen" aria-hidden="true">
+    <div class="phone-status"><span>9:41</span><span class="phone-island"></span><span class="phone-sig"><i></i><i></i><i></i><b></b></span></div>
+    <div class="app-bar">
+      <img src="{{ '/assets/img/logo.png' | relative_url }}" alt="" width="22" height="22">
+      <span class="app-word">Knalpunt</span>
+      <span class="app-bar-icons"><svg class="i"><use href="#i-search"/></svg><svg class="i"><use href="#i-gear"/></svg></span>
+    </div>
+    <div class="app-body">
+      {{ include.screen }}
+    </div>
+    <nav class="app-nav">
+      <span class="{% if include.tab == 'home' %}on{% endif %}"><svg class="i"><use href="#i-home"/></svg>Home</span>
+      <span class="app-nav-add {% if include.tab == 'add' %}on{% endif %}"><b><svg class="i"><use href="#i-plus"/></svg></b></span>
+      <span class="{% if include.tab == 'profile' %}on{% endif %}"><svg class="i"><use href="#i-person"/></svg>Profiel</span>
+    </nav>
+  </div>
+</div>

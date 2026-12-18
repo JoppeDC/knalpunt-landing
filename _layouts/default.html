@@ -2,10 +2,12 @@
 <html lang="{{ page.lang | default: site.lang | default: 'nl' }}">
 {% include head.html %}
 <body>
+{% include icons.html %}
 {% include header.html %}
 <main>
 {{ content }}
 </main>
 {% include footer.html %}
+<script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
 </body>
 </html>

@@ -5,162 +5,245 @@ description: >-
   ronde je treffers en zie hoe je stap voor stap beter wordt.
 ---
 
+{%- comment -%} ===== Phone screens (example data) ===== {%- endcomment -%}
+
+{%- capture feed_screen -%}
+<div class="a-card">
+  <div class="a-head"><span class="a-av">J</span><div><b>Jan</b><small><svg class="i"><use href="#i-cal"/></svg>Vandaag</small></div></div>
+  <div class="a-rounds">
+    <span class="t hi"><small>R1</small><b>21/25</b><small>84%</small></span>
+    <span class="t mid"><small>R2</small><b>19/25</b><small>76%</small></span>
+    <span class="t hi"><small>R3</small><b>23/25</b><small>92%</small></span>
+  </div>
+  <div class="a-row"><span><svg class="i"><use href="#i-bars"/></svg>Totaal</span><span class="pill hi">63/75 · 84%</span></div>
+  <div class="a-row a-loc"><svg class="i"><use href="#i-pin"/></svg><b>Jouw club</b> · Sporting</div>
+  <div class="a-foot"><span class="a-badge"><svg class="i"><use href="#i-star"/></svg>Persoonlijk record</span><span class="a-like"><svg class="i"><use href="#i-heart-fill"/></svg>4</span></div>
+</div>
+<div class="a-card">
+  <div class="a-head"><span class="a-av b">S</span><div><b>Sanne</b><small><svg class="i"><use href="#i-cal"/></svg>Gisteren</small></div></div>
+  <div class="a-rounds">
+    <span class="t mid"><small>R1</small><b>18/25</b><small>72%</small></span>
+    <span class="t hi"><small>R2</small><b>20/25</b><small>80%</small></span>
+    <span class="t mid"><small>R3</small><b>19/25</b><small>76%</small></span>
+  </div>
+  <div class="a-row"><span><svg class="i"><use href="#i-bars"/></svg>Totaal</span><span class="pill mid">57/75 · 76%</span></div>
+</div>
+{%- endcapture -%}
+
+{%- capture log_screen -%}
+<h4 class="a-title">Nieuwe sessie</h4>
+<div class="a-chips"><span class="on">Sporting</span><span>Trap</span><span>Skeet</span></div>
+<div class="a-field"><svg class="i"><use href="#i-pin"/></svg>Jouw club</div>
+<div class="a-field"><svg class="i"><use href="#i-cal"/></svg>Zaterdag 14 december</div>
+<p class="a-label">Rondes</p>
+<div class="a-rounds pop">
+  <span class="t hi"><small>R1</small><b>22/25</b><small>88%</small></span>
+  <span class="t mid"><small>R2</small><b>18/25</b><small>72%</small></span>
+  <span class="t hi"><small>R3</small><b>20/25</b><small>80%</small></span>
+  <span class="t hi"><small>R4</small><b>25/25</b><small>100%</small></span>
+</div>
+<div class="a-total"><span>Totaal</span><b><span data-count="85">85</span>/100</b></div>
+<span class="a-btn">Publiceren</span>
+{%- endcapture -%}
+
+{%- capture stats_screen -%}
+<h4 class="a-title">Statistieken</h4>
+<div class="a-card a-pad">
+  <small class="a-muted">Gemiddelde nauwkeurigheid</small>
+  <div class="a-big"><b><span data-count="84">84</span>%</b><span class="up">+12%</span></div>
+  <svg class="a-chart" viewBox="0 0 240 90" preserveAspectRatio="none">
+    <defs><linearGradient id="chartfill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#4C7833" stop-opacity=".22"/><stop offset="1" stop-color="#4C7833" stop-opacity="0"/></linearGradient></defs>
+    <path class="area" d="M4 74 L44 64 L84 68 L124 46 L164 40 L204 26 L236 14 L236 90 L4 90Z" fill="url(#chartfill)"/>
+    <path class="line" pathLength="1" d="M4 74 L44 64 L84 68 L124 46 L164 40 L204 26 L236 14" fill="none" stroke="#4C7833" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  </svg>
+  <div class="a-months"><span>jul</span><span>aug</span><span>sep</span><span>okt</span><span>nov</span><span>dec</span></div>
+</div>
+<div class="a-card a-pad">
+  <small class="a-muted">Per geweer</small>
+  <div class="a-gun"><span>Beretta 694</span><b>86%</b><i style="--w:86%"></i></div>
+  <div class="a-gun"><span>Browning B525</span><b>79%</b><i style="--w:79%"></i></div>
+</div>
+{%- endcapture -%}
+
+{%- capture friends_screen -%}
+<div class="a-event">
+  <small><svg class="i"><use href="#i-trophy"/></svg>Evenement</small>
+  <b>Kerstwedstrijd</b>
+  <span>Jouw club · 21 december</span>
+</div>
+<p class="a-label">Vrienden</p>
+<ol class="a-board">
+  <li><em>1</em><span class="a-av sm">M</span><span>Mark</span><span class="pill hi">68/75</span></li>
+  <li class="me"><em>2</em><span class="a-av sm">J</span><span>Jij</span><span class="pill hi">63/75</span></li>
+  <li><em>3</em><span class="a-av sm b">S</span><span>Sanne</span><span class="pill mid">57/75</span></li>
+  <li><em>4</em><span class="a-av sm c">T</span><span>Tom</span><span class="pill mid">54/75</span></li>
+</ol>
+<p class="a-label">Badges</p>
+<div class="a-badges">
+  <span><i>🎯</i>Perfecte ronde</span>
+  <span><i>🔥</i>Weekendstrijder</span>
+  <span><i>🏅</i>50 rondes</span>
+</div>
+{%- endcapture -%}
+
 <!-- HERO -->
-<section class="hero" id="top">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <h1>Het scorebriefje dat je niet kwijtraakt.</h1>
-      <p class="lede">Knalpunt is een eenvoudig logboek voor kleiduivenschieten. Noteer na elke ronde je treffers en zie hoe je stap voor stap beter wordt.</p>
-      <a class="btn btn-primary" href="{{ site.app_url }}/signup">Gratis beginnen</a>
-      <p class="fineprint">Je hoeft niets te downloaden. Voor Sporting, Trap en Skeet.</p>
+<section class="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap hero-copy">
+    <p class="eyebrow reveal"><span class="dot"></span>Voor Sporting, Trap en Skeet</p>
+    <h1 class="reveal" style="--d:1">Elke ronde geteld.<br><span class="grad">Elk seizoen beter.</span></h1>
+    <p class="lede reveal" style="--d:2">Knalpunt is het logboek voor kleiduivenschutters. Noteer je treffers in een paar tikken, zie je scores stijgen en schiet samen met je vrienden.</p>
+    <div class="cta-row reveal" style="--d:3">
+      <a class="btn btn-primary btn-lg" href="{{ site.app_url }}/signup">Gratis beginnen<svg class="i"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-ghost btn-lg" href="{{ site.app_url }}/login">Inloggen</a>
     </div>
+    <p class="fineprint reveal" style="--d:4">Gratis · Werkt in je browser · Geen download nodig</p>
+  </div>
 
-    <!-- Copy of the app's feed card. Example data. -->
-    <div class="card scard" role="img" aria-label="Voorbeeld van een sessie in Knalpunt: drie rondes, 63 van de 75 kleiduiven geraakt, 84 procent">
-      <div class="scard-head">
-        <span class="avatar">J</span>
-        <div>
-          <span class="scard-name">Jan</span>
-          <span class="scard-date">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>
-            Vandaag
-          </span>
-        </div>
+  <div class="stage">
+    <p class="stage-word" aria-hidden="true">Knalpunt</p>
+    <div class="stage-phone">
+      {% include phone.html screen=feed_screen tab="home" class="phone-hero" label="De Knalpunt-app op een telefoon: een feed met sessies van Jan (63 van 75, 84 procent) en Sanne (57 van 75, 76 procent)" %}
+      <div class="float float-a" aria-hidden="true">
+        <span class="float-ico">🎯</span>
+        <div><b>Perfecte ronde</b><small>25/25 op ronde 4</small></div>
       </div>
-      <div class="rounds">
-        <div class="tile tile-high"><small>R1</small><b>21/25</b><small>84%</small></div>
-        <div class="tile tile-mid"><small>R2</small><b>19/25</b><small>76%</small></div>
-        <div class="tile tile-high"><small>R3</small><b>23/25</b><small>92%</small></div>
+      <div class="float float-b" aria-hidden="true">
+        <small>Dit seizoen</small>
+        <b class="up-big">+12%</b>
+        <svg viewBox="0 0 80 28"><path d="M2 24 L18 18 L32 20 L48 10 L62 8 L78 3" fill="none" stroke="#4C7833" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
-      <div class="scard-row">
-        <span class="scard-label">
-          <span class="ichip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="13" width="4" height="7"/><rect x="10" y="9" width="4" height="11"/><rect x="16" y="4" width="4" height="16"/></svg></span>
-          Totaalscore
-        </span>
-        <span class="scorepill scorepill-high">63/75<span class="bar"></span><span class="pct">84%</span></span>
-      </div>
-      <div class="scard-row scard-loc">
-        <span class="ichip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
-        <span class="place">Jouw club</span><span class="dot">•</span><span class="course">Sporting</span>
-      </div>
-      <div class="scard-foot">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>
-        4
+      <div class="float float-c" aria-hidden="true">
+        <span class="a-av sm">M</span>
+        <div><b>Mark</b><small>vindt je sessie leuk</small></div>
+        <svg class="i heart"><use href="#i-heart-fill"/></svg>
       </div>
     </div>
   </div>
 </section>
 
-<!-- WHAT YOU CAN DO -->
-<section class="sec" id="wat">
+<!-- FACTS -->
+<section class="facts">
+  <div class="wrap"><div class="facts-grid">
+    <div class="fact reveal"><b>&lt;1 min</b><span>om een sessie te noteren</span></div>
+    <div class="fact reveal" style="--d:1"><b>3</b><span>disciplines: Sporting, Trap, Skeet</span></div>
+    <div class="fact reveal" style="--d:2"><b>€0</b><span>gratis, hoe vaak je ook schiet</span></div>
+    <div class="fact reveal" style="--d:3"><b>NL · EN</b><span>in het Nederlands en Engels</span></div>
+  </div></div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="functies">
   <div class="wrap">
-    <div class="sec-head">
-      <h2>Wat kun je met Knalpunt?</h2>
-      <p class="muted">Vier simpele dingen. Een handleiding heb je niet nodig.</p>
+    <div class="sec-head reveal">
+      <p class="eyebrow"><span class="dot"></span>Wat je ermee doet</p>
+      <h2>Alles van je schietdag,<br>op één plek.</h2>
     </div>
-    <div class="features">
-      <div class="card feature">
-        <h3>Je rondes noteren</h3>
-        <p>Vul na het schieten in hoeveel kleiduiven je hebt geraakt. Dat duurt nog geen minuut.</p>
-        <div class="feature-demo rounds" aria-hidden="true">
-          <div class="tile tile-high"><small>R1</small><b>22/25</b><small>88%</small></div>
-          <div class="tile tile-mid"><small>R2</small><b>18/25</b><small>72%</small></div>
-          <div class="tile tile-high"><small>R3</small><b>20/25</b><small>80%</small></div>
-          <div class="tile tile-add">+</div>
-        </div>
-      </div>
 
-      <div class="card feature">
-        <h3>Zien dat je beter wordt</h3>
-        <p>In een duidelijke grafiek zie je hoe je scores vooruitgaan, en met welk geweer je het best schiet.</p>
-        <svg class="feature-demo chart" role="img" aria-label="Voorbeeldgrafiek: de nauwkeurigheid stijgt van 62 naar 84 procent" viewBox="0 0 320 96">
-          <path d="M0 12h320M0 36h320M0 60h320M0 84h320" stroke="#EBE8E1" stroke-width="1"/>
-          <polyline points="8,78 68,66 128,70 188,46 248,38 312,18" fill="none" stroke="#4C7833" stroke-width="2"/>
-          <g fill="#4C7833"><circle cx="8" cy="78" r="4"/><circle cx="68" cy="66" r="4"/><circle cx="128" cy="70" r="4"/><circle cx="188" cy="46" r="4"/><circle cx="248" cy="38" r="4"/><circle cx="312" cy="18" r="4"/></g>
-        </svg>
+    <div class="frow">
+      <div class="frow-copy reveal">
+        <span class="fnum">01</span>
+        <h3>Noteer je rondes in een paar tikken</h3>
+        <p>Kies je discipline en je club, en vul per ronde je treffers in. Knalpunt telt alles op en kleurt elke ronde naar hoe goed die was.</p>
+        <ul class="ticks">
+          <li><svg class="i"><use href="#i-check"/></svg>Bewaar als concept en publiceer later</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Voeg een foto van de dag toe</li>
+        </ul>
       </div>
-
-      <div class="card feature">
-        <h3>Je vrienden volgen</h3>
-        <p>Kijk hoe je schietvrienden het deden, geef ze een like en vergelijk jullie scores op evenementen van de club.</p>
-        <div class="feature-demo friends" aria-hidden="true">
-          <div class="friend"><span class="avatar avatar-sm">M</span><span class="friend-name">Mark</span><span class="scorepill scorepill-high">68/75</span></div>
-          <div class="friend"><span class="avatar avatar-sm">S</span><span class="friend-name">Sanne</span><span class="scorepill scorepill-mid">57/75</span></div>
-        </div>
+      <div class="frow-media reveal" style="--d:1">
+        <div class="media-bg"></div>
+        {% include phone.html screen=log_screen tab="add" label="Een nieuwe sessie invullen in Knalpunt: vier rondes, samen 85 van 100" %}
       </div>
+    </div>
 
-      <div class="card feature">
-        <h3>Badges verdienen</h3>
-        <p>Een persoonlijk record of een mooie mijlpaal? Dan krijg je er een badge bij op je profiel.</p>
-        <div class="feature-demo chips" aria-hidden="true">
-          <span class="chip">Eerste sessie</span>
-          <span class="chip">Perfecte ronde</span>
-          <span class="chip">Weekendstrijder</span>
-          <span class="chip">50 ronden</span>
-        </div>
+    <div class="frow flip">
+      <div class="frow-copy reveal">
+        <span class="fnum">02</span>
+        <h3>Zie jezelf beter worden</h3>
+        <p>Je nauwkeurigheid per maand in één grafiek. En per geweer zie je waarmee je het best schiet.</p>
+        <ul class="ticks">
+          <li><svg class="i"><use href="#i-check"/></svg>Persoonlijke records en hoogste scores</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Statistieken per geweer en per club</li>
+        </ul>
+      </div>
+      <div class="frow-media reveal" style="--d:1">
+        <div class="media-bg"></div>
+        {% include phone.html screen=stats_screen tab="profile" label="Statistieken in Knalpunt: de nauwkeurigheid stijgt dit seizoen naar 84 procent" %}
+      </div>
+    </div>
+
+    <div class="frow">
+      <div class="frow-copy reveal">
+        <span class="fnum">03</span>
+        <h3>Schiet samen met je vrienden</h3>
+        <p>Volg je schietvrienden, geef een like en vergelijk jullie scores op de evenementen van je club. Mooie prestaties leveren badges op.</p>
+        <ul class="ticks">
+          <li><svg class="i"><use href="#i-check"/></svg>Klassement per evenement</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Deel je score als mooie afbeelding</li>
+        </ul>
+      </div>
+      <div class="frow-media reveal" style="--d:1">
+        <div class="media-bg"></div>
+        {% include phone.html screen=friends_screen tab="home" label="Een evenement in Knalpunt met het klassement van je vrienden en je badges" %}
       </div>
     </div>
   </div>
 </section>
 
-<!-- HOW IT WORKS -->
-<section class="sec" id="hoe">
+<!-- INSTALL -->
+<section class="install">
   <div class="wrap">
-    <div class="card panel">
-      <h2>Zo werkt het</h2>
-      <ol class="steps">
-        <li class="step">
-          <span class="avatar" aria-hidden="true">1</span>
-          <div><strong>Maak een account aan</strong><span>Je hebt alleen een e-mailadres nodig. Binnen een minuut kun je beginnen.</span></div>
-        </li>
-        <li class="step">
-          <span class="avatar" aria-hidden="true">2</span>
-          <div><strong>Ga schieten</strong><span>Kies achteraf je club en vul per ronde je treffers in. Een foto erbij mag, maar hoeft niet.</span></div>
-        </li>
-        <li class="step">
-          <span class="avatar" aria-hidden="true">3</span>
-          <div><strong>Kijk terug wanneer je wilt</strong><span>Elke sessie blijft bewaard. Open Knalpunt en bekijk je scores, je vooruitgang en hoe je vrienden het doen.</span></div>
-        </li>
+    <div class="install-card">
+      <div class="install-copy reveal">
+        <p class="eyebrow light"><span class="dot"></span>Geen App Store nodig</p>
+        <h2>Op je beginscherm,<br>net als elke app.</h2>
+        <p>Knalpunt werkt in je browser. Zet het op je beginscherm en het opent schermvullend, met een eigen icoon.</p>
+      </div>
+      <ol class="install-steps">
+        <li class="reveal" style="--d:1"><span class="step-ico"><svg class="i"><use href="#i-arrow"/></svg></span><b>Open Knalpunt</b><span>op je telefoon</span></li>
+        <li class="reveal" style="--d:2"><span class="step-ico"><svg class="i"><use href="#i-share"/></svg></span><b>Tik op Delen</b><span>of op het menu</span></li>
+        <li class="reveal" style="--d:3"><span class="step-ico icon"><img src="{{ '/assets/icons/icon-192.png' | relative_url }}" alt="" width="40" height="40"></span><b>Zet op beginscherm</b><span>en klaar</span></li>
       </ol>
     </div>
   </div>
 </section>
 
-<!-- QUESTIONS -->
-<section class="sec" id="vragen">
-  <div class="wrap">
-    <div class="card panel faq">
+<!-- FAQ -->
+<section class="faq" id="vragen">
+  <div class="wrap faq-grid">
+    <div class="sec-head reveal">
+      <p class="eyebrow"><span class="dot"></span>Vragen</p>
       <h2>Goed om te weten</h2>
-      <div class="qa">
-        <h3>Moet ik iets installeren?</h3>
-        <p>Nee. Knalpunt opent gewoon in je browser, het programma waarmee je ook andere websites bekijkt. Als je wilt, zet je het op het beginscherm van je telefoon. Dan open je het net als elke andere app.</p>
-      </div>
-      <div class="qa">
-        <h3>Wat kost het?</h3>
+    </div>
+    <div class="faq-list reveal" style="--d:1">
+      <details>
+        <summary>Wat kost Knalpunt?</summary>
         <p>Niets. Knalpunt is gratis, hoe vaak je ook schiet.</p>
-      </div>
-      <div class="qa">
-        <h3>Wie kan mijn scores zien?</h3>
-        <p>Andere gebruikers van Knalpunt zien de sessies die je deelt. Een sessie die je als concept bewaart, blijft alleen voor jou zichtbaar.</p>
-      </div>
-      <div class="qa">
-        <h3>In welke talen werkt Knalpunt?</h3>
-        <p>In het Nederlands en in het Engels.</p>
-      </div>
+      </details>
+      <details>
+        <summary>Moet ik iets installeren?</summary>
+        <p>Nee. Knalpunt opent in je browser, op je telefoon of computer. Wil je het als app gebruiken, zet het dan op je beginscherm.</p>
+      </details>
+      <details>
+        <summary>Wie kan mijn scores zien?</summary>
+        <p>Andere schutters zien de sessies die je publiceert. Een sessie die je als concept bewaart, blijft alleen voor jou zichtbaar.</p>
+      </details>
+      <details>
+        <summary>Welke disciplines kan ik bijhouden?</summary>
+        <p>Sporting, Trap en Skeet. Per sessie kies je de discipline en de club waar je schoot.</p>
+      </details>
     </div>
   </div>
 </section>
 
 <!-- CLOSING -->
-<section class="sec">
+<section class="closing">
   <div class="wrap">
-    <div class="card closing">
-      <img src="{{ '/assets/img/logo.png' | relative_url }}" alt="De Knalpunt-mascotte, een lachende oranje kleiduif die zwaait" width="96" height="94">
-      <div class="closing-copy">
-        <h2>Klaar voor je volgende ronde?</h2>
-        <p>Maak vandaag gratis een account aan en noteer dit weekend je eerste sessie.</p>
-      </div>
-      <a class="btn btn-primary" href="{{ site.app_url }}/signup">Gratis beginnen</a>
+    <div class="closing-card reveal">
+      <img class="mascot" src="{{ '/assets/img/logo.png' | relative_url }}" alt="De Knalpunt-mascotte, een lachende oranje kleiduif die zwaait" width="112" height="109">
+      <h2>Klaar voor je volgende ronde?</h2>
+      <p>Maak gratis een account aan en noteer dit weekend je eerste sessie.</p>
+      <a class="btn btn-light btn-lg" href="{{ site.app_url }}/signup">Gratis beginnen<svg class="i"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
 </section>
