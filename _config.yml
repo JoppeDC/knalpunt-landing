@@ -11,7 +11,7 @@ lang: nl
 locale: nl_BE
 
 # The live PWA — single source of truth for all CTAs
-app_url: "https://knalpunt.joppe.dev"
+app_url: "https://app.knalpunt.be"
 
 twitter:
   card: summary_large_image
