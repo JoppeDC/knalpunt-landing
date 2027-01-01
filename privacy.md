@@ -61,7 +61,8 @@ aangemeld te houden en kleine voorkeuren te onthouden.
 
 - **Supabase** beheert de database, de aanmelding en de foto's. Die staan in
   Frankfurt, in de Europese Unie.
-- **Cloudflare** levert de app aan je browser.
+- **Cloudflare** levert de app aan je browser en telt bezoeken aan de app, zonder
+  cookies.
 - **GitHub** levert deze website aan je browser.
 
 Dit zijn internationale bedrijven. Gaan er gegevens buiten de Europese Unie, dan

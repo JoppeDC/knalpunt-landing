@@ -62,7 +62,8 @@ preferences.
 
 - **Supabase** runs the database, sign-in and photo storage. These are in
   Frankfurt, in the European Union.
-- **Cloudflare** delivers the app to your browser.
+- **Cloudflare** delivers the app to your browser and counts visits to the app,
+  without cookies.
 - **GitHub** delivers this website to your browser.
 
 These are international companies. If data leaves the European Union, that
