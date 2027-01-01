@@ -31,7 +31,10 @@ responsible for your data. Questions? Email
 
 ## Who can see what
 
-- **Your guns** are visible only to you and to the administrator.
+- **Your list of guns** is visible only to you and to the administrator.
+- **The gun you used in a session** (make, model and gauge) is also visible to
+  your followers. Anyone with an account can follow you. If you do not want to
+  show it, leave the gun empty on your session.
 - **Your name, username, profile picture, published sessions, badges and who you
   follow** are visible to everyone with a Knalpunt account. That includes which
   range you were at, and when.

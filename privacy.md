@@ -31,7 +31,10 @@ Knalpunt, is verantwoordelijk voor je gegevens. Vragen? Mail
 
 ## Wie wat kan zien
 
-- **Je geweren** zijn alleen zichtbaar voor jou en voor de beheerder.
+- **Je lijst met geweren** is alleen zichtbaar voor jou en voor de beheerder.
+- **Het geweer waarmee je een sessie schoot** (merk, model en kaliber) zien ook
+  je volgers. Iedereen met een account kan je volgen. Wil je dat niet tonen,
+  kies dan geen geweer bij je sessie.
 - **Je naam, gebruikersnaam, profielfoto, gepubliceerde sessies, badges en wie
   je volgt** zijn zichtbaar voor iedereen met een Knalpunt-account. Daar hoort
   ook bij op welke schietbaan je was, en wanneer.
