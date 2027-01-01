@@ -1,0 +1,7 @@
+{%- for g in site.data.guides %}{% if g.url != page.url %}
+<a class="guide-card" href="{{ g.url | relative_url }}">
+  <b>{{ g.title }}</b>
+  <span>{{ g.text }}</span>
+  <span class="more">Bekijk<svg class="i"><use href="#i-arrow"/></svg></span>
+</a>
+{%- endif %}{% endfor %}

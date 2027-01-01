@@ -13,9 +13,6 @@ locale: nl_BE
 # The live PWA — single source of truth for all CTAs
 app_url: "https://app.knalpunt.be"
 
-twitter:
-  card: summary_large_image
-
 # Site-wide default og:image for jekyll-seo-tag
 defaults:
   - scope:
@@ -26,6 +23,7 @@ defaults:
 # Build settings
 plugins:
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 exclude:
   - .superdesign/

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!-- Source of the two PDFs in assets/scorebriefje. Rebuild: node _print/build.js -->
+<html lang="nl"><head><meta charset="utf-8"><title>Scorebriefje kleiduifschieten</title>
+<style>
+@font-face{font-family:Inter;font-weight:100 900;src:url(../assets/fonts/inter-latin-wght-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:700;src:url(../assets/fonts/poppins-latin-700-normal.woff2)}
+*{box-sizing:border-box;margin:0}
+body{font:400 9.5pt/1.3 Inter;color:#1F1C15;-webkit-print-color-adjust:exact}
+.page{display:none;flex-direction:column;padding:12mm}
+body.jezelf .jezelf{display:flex;width:210mm;height:296.5mm}
+body.ploeg .ploeg{display:flex;width:297mm;height:209.5mm}
+header{display:flex;align-items:center;gap:3mm;margin-bottom:6mm}
+header img{height:11mm}
+h1{font:700 17pt/1 Poppins;flex:1}
+header span{font-weight:600;color:#3D6229}
+.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm 6mm;margin-bottom:6mm}
+.fields div{border-bottom:.3mm solid #7C7054;padding-bottom:1mm;height:8mm;display:flex;align-items:flex-end;color:#5D543F}
+table{border-collapse:collapse;width:100%;table-layout:fixed}
+th,td{border:.25mm solid #9B8C69;text-align:center;padding:0}
+th{font-weight:600;font-size:7.5pt;height:6mm;background:#F3F5F1;color:#2E4D1F}
+td:nth-child(5n+1),th:nth-child(5n+1){border-right:.8mm solid #5D543F}
+tr>*:first-child{border-right:.8mm solid #5D543F}
+.jezelf td{height:16mm}.ploeg td{height:9mm}
+.jezelf tr>*:first-child{width:12mm}.ploeg tr>*:first-child{width:52mm}
+tr>*:last-child{width:17mm;background:#F8F7F4}
+td:first-child{font-weight:700}
+.sum{display:flex;justify-content:flex-end;gap:8mm;margin-top:5mm;font-weight:600;font-size:11pt}
+.sum i{display:inline-block;width:26mm;border-bottom:.3mm solid #7C7054}
+.notes{margin-top:6mm;flex:1;border:.25mm solid #9B8C69;border-radius:3mm;padding:3mm;color:#5D543F}
+.ploeg h2{font:700 11pt/1 Poppins;margin:0 0 2.5mm}.ploeg table+h2{margin-top:6mm}
+footer{margin-top:4mm;color:#5D543F;font-size:8.5pt}footer b{color:#3D6229}
+</style></head><body>
+<section class="page jezelf"><header><img src="../assets/img/logo.png"><h1>Scorebriefje</h1><span>knalpunt.be</span></header>
+<div class="fields"><div>Naam</div><div>Datum</div><div>Club</div><div>Discipline</div><div>Geweer</div><div>Patronen en weer</div></div>
+<table id="a"></table><div class="sum"><span>Totaal <i></i></span><span>Procent <i></i></span></div>
+<div class="notes">Notities: welke duif bleef je missen?</div>
+<footer>1 = raak, 0 = mis. Liever op je telefoon? Dat kan gratis op <b>knalpunt.be</b></footer></section>
+<section class="page ploeg"><header><img src="../assets/img/logo.png"><h1>Scorebriefje voor je ploeg</h1><span>knalpunt.be</span></header>
+<div class="fields"><div>Datum</div><div>Club</div><div>Discipline</div></div>
+<h2>Ronde 1</h2><table id="b"></table><h2>Ronde 2</h2><table id="c"></table>
+<footer style="margin-top:auto">1 = raak, 0 = mis. Liever op je telefoon? Dat kan gratis op <b>knalpunt.be</b></footer></section>
+<script>
+const fill=(id,first,rows)=>{const n=[...Array(25)].map((_,i)=>i+1);
+document.getElementById(id).innerHTML=`<tr><th>${first}</th>${n.map(i=>`<th>${i}</th>`).join('')}<th>Totaal</th></tr>`+rows.map(r=>`<tr><td>${r}</td>${n.map(()=>'<td></td>').join('')}<td></td></tr>`).join('')}
+fill('a','Ronde',[1,2,3,4,5,6,7,8]);fill('b','Schutter',Array(6).fill(''));fill('c','Schutter',Array(6).fill(''));
+</script></body></html>

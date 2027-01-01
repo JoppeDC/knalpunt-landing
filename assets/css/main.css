@@ -546,6 +546,47 @@ a:hover { color: var(--forest-800); }
 .prose .big { font-size: 80px; line-height: 1; }
 .prose .btn { margin-top: 8px; }
 
+/* ---------- Guides (text pages for shooters) ---------- */
+.guides { padding: 100px 0 0; }
+.guide-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 48px; }
+.guide-card { display: flex; flex-direction: column; gap: 10px; padding: 28px; border-radius: 24px; background: var(--paper); border: 1px solid var(--divider); box-shadow: var(--shadow-soft); color: var(--muted); text-decoration: none; transition: border-color 0.2s, transform 0.2s var(--ease); }
+.guide-card:hover { color: var(--muted); border-color: var(--forest-200); transform: translateY(-2px); }
+.guide-card b { font-family: var(--font-display); font-size: 20px; line-height: 1.25; color: var(--heading); }
+.guide-card .more { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 8px; font-weight: 600; color: var(--forest-600); }
+.footer-guides { width: 100%; }
+
+.guide { max-width: 860px; margin: 0 auto; }
+.guide .prose { max-width: none; padding: 56px; }
+.guide .prose h1 { font-size: clamp(30px, 4.6vw, 46px); overflow-wrap: break-word; }
+.guide .prose h2 { margin: 48px 0 12px; font-size: clamp(23px, 2.8vw, 28px); line-height: 1.2; letter-spacing: -0.01em; }
+.guide .prose h3 { margin: 28px 0 6px; font-size: 19px; line-height: 1.3; }
+.guide .prose > p:first-of-type { font-size: 19px; }
+.guide .prose ul, .guide .prose ol { margin: 16px 0; padding-left: 22px; color: var(--muted); }
+.guide .prose ul { list-style: disc; }
+.guide .prose ol { list-style: decimal; }
+.guide .prose li + li { margin-top: 8px; }
+.guide .prose li::marker { color: var(--forest-500); }
+.guide .prose strong, .guide .prose th { color: var(--heading); }
+.guide .prose .note { margin-top: 32px; font-size: 15px; color: var(--subtle); }
+.table-scroll { margin: 20px 0; overflow-x: auto; border: 1px solid var(--divider); border-radius: var(--radius-card); }
+.table-scroll table { width: 100%; min-width: 600px; border-collapse: collapse; font-size: 15px; line-height: 1.45; color: var(--muted); }
+.table-scroll th, .table-scroll td { padding: 12px 16px; text-align: left; vertical-align: top; }
+.table-scroll tr + tr > *, .table-scroll tbody tr > * { border-top: 1px solid var(--divider); }
+.table-scroll thead th { background: var(--forest-50); }
+
+.sheets { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 28px 0; }
+.sheet { display: flex; flex-direction: column; gap: 12px; padding: 20px; border-radius: 20px; background: var(--forest-50); }
+.sheet-img { display: grid; place-items: center; height: 280px; }
+.sheet-img img { width: auto; height: auto; max-height: 280px; border-radius: 6px; box-shadow: var(--shadow-float); }
+.sheet h2 { margin: 8px 0 0 !important; font-size: 20px !important; }
+.sheet .btn { margin-top: auto; }
+
+.guide-cta { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 24px; padding: 32px 40px; border-radius: 24px; color: var(--forest-100); background: linear-gradient(160deg, var(--forest-500), var(--forest-700)); }
+.guide-cta h2 { color: #FFFFFF; font-size: 24px; line-height: 1.2; }
+.guide-cta p { margin-top: 6px; }
+.guide-cta .btn { flex: none; }
+.guide .guide-grid { grid-template-columns: 1fr 1fr; margin-top: 24px; }
+
 /* ---------- Scroll reveals (only when JS opted in) ---------- */
 .js .reveal {
   opacity: 0;
@@ -594,6 +635,8 @@ a:hover { color: var(--forest-800); }
   .facts-grid { grid-template-columns: 1fr 1fr; }
   .fact:nth-child(3) { border-left: 0; }
   .fact:nth-child(n+3) { border-top: 1px solid var(--divider); }
+  .guide-grid, .guide .guide-grid, .sheets { grid-template-columns: 1fr; }
+  .guide-cta { flex-direction: column; align-items: flex-start; padding: 28px 24px; }
   .frow, .frow.flip { grid-template-columns: 1fr; margin-top: 72px; }
   .frow.flip .frow-copy { order: 0; }
   .frow-copy { justify-self: start; }
@@ -621,5 +664,8 @@ a:hover { color: var(--forest-800); }
   .install-card { padding: 36px 22px; gap: 32px; }
   .closing { padding: 72px 0 56px; }
   .closing-card { padding: 52px 22px; }
-  .prose { padding: 28px 22px; }
+  .prose, .guide .prose { padding: 28px 22px; }
+  .guides { padding-top: 72px; }
+  .table-scroll table { min-width: 520px; font-size: 14px; }
+  .table-scroll th, .table-scroll td { padding: 10px; }
 }
