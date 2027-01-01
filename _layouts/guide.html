@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<section class="sec page">
+  <div class="wrap guide">
+    <article class="card prose">
+      <h1>{{ page.heading | default: page.title }}</h1>
+      {{ content }}
+    </article>
+    <aside class="guide-cta">
+      <div>
+        <h2>{{ page.cta_title | default: "Hou je scores bij in Knalpunt" }}</h2>
+        <p>{{ page.cta_text | default: "Gratis, in je browser. Je ziet meteen of je beter wordt." }}</p>
+      </div>
+      <a class="btn btn-light" href="{{ site.app_url }}/signup">Gratis beginnen<svg class="i"><use href="#i-arrow"/></svg></a>
+    </aside>
+    <nav class="guide-grid" aria-label="Meer voor schutters">
+      {%- include guide-cards.html %}
+    </nav>
+  </div>
+</section>

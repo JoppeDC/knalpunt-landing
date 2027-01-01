@@ -9,6 +9,11 @@
       <a href="{{ site.app_url }}/login">Inloggen</a>
       <a href="mailto:{{ site.email }}">Contact</a>
     </nav>
+    <nav class="footer-links footer-guides" aria-label="Handige pagina's">
+      {%- for g in site.data.guides %}
+      <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+      {%- endfor %}
+    </nav>
     <p class="footer-note">Het logboek voor kleiduivenschutters.</p>
   </div>
 </footer>
