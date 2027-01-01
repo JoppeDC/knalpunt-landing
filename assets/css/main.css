@@ -542,6 +542,10 @@ a:hover { color: var(--forest-800); }
 .prose h1 { font-size: 36px; line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 16px; }
 .prose p { color: var(--muted); }
 .prose p + p { margin-top: 16px; }
+.prose h2 { margin: 36px 0 8px; font-size: 22px; line-height: 1.3; }
+.prose ul { margin: 16px 0; padding-left: 22px; list-style: disc; color: var(--muted); }
+.prose li + li { margin-top: 8px; }
+.prose li strong { color: var(--heading); }
 .prose.center { text-align: center; max-width: 520px; }
 .prose .big { font-size: 80px; line-height: 1; }
 .prose .btn { margin-top: 8px; }
