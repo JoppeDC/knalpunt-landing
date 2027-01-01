@@ -8,7 +8,7 @@ description: >-
 
 Laatst aangepast op 1 januari 2027. [English version](/en/terms/)
 
-Dit zijn de afspraken tussen jou en Joppe, de maker van Knalpunt. Door een
+Dit zijn de afspraken tussen jou en Joppe De Cuyper, de maker van Knalpunt. Door een
 account te maken ga je ermee akkoord.
 
 ## Wat Knalpunt is

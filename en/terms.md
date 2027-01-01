@@ -10,7 +10,7 @@ description: >-
 
 Last changed on 1 January 2027. [Nederlandse versie](/voorwaarden/)
 
-This is the agreement between you and Joppe, who makes Knalpunt. By creating an
+This is the agreement between you and Joppe De Cuyper, who makes Knalpunt. By creating an
 account you accept it.
 
 ## What Knalpunt is

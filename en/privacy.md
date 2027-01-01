@@ -10,7 +10,7 @@ description: >-
 
 Last changed on 1 January 2027. [Nederlandse versie](/privacy/)
 
-Knalpunt is a free logbook for clay shooters. Joppe, who makes Knalpunt, is
+Knalpunt is a free logbook for clay shooters. Joppe De Cuyper, who makes Knalpunt, is
 responsible for your data. Questions? Email
 [{{ site.email }}](mailto:{{ site.email }}).
 

@@ -9,7 +9,7 @@ description: >-
 
 Laatst aangepast op 1 januari 2027. [English version](/en/privacy/)
 
-Knalpunt is een gratis logboek voor kleiduivenschutters. Joppe, de maker van
+Knalpunt is een gratis logboek voor kleiduivenschutters. Joppe De Cuyper, de maker van
 Knalpunt, is verantwoordelijk voor je gegevens. Vragen? Mail
 [{{ site.email }}](mailto:{{ site.email }}).
 
